@@ -43,6 +43,10 @@ Funciona com programas Win32 e apps da Microsoft Store. Cada conta do Windows te
 
 No Windhawk, abra **Explorar**, procure **Reopen Programs at Sign-in** e instale.
 
+## Outras contribuições
+
+- [tozmoz/FMLibreEditor #272](https://github.com/tozmoz/FMLibreEditor/pull/272): tradução para português do Brasil (pt-BR), aceita no projeto.
+
 ## Autoria
 
 Projeto de Bruno Lima ([@brdantas26](https://github.com/brdantas26)), desenvolvido **com assistência de IA (Claude)**. O código foi escrito pela IA. Defini os requisitos, compilei e testei no meu computador, coletei os logs que levaram ao diagnóstico dos problemas e conduzi a publicação no repositório oficial.
